@@ -1,0 +1,13 @@
+# Welcome to Fika: a mental health and productivity assistant!
+
+In a world currently focused on chronic productivity in the face of a struggling job market and where minimum wage does not mean a livable wage, we often neglect the need to have the space in our day to find friends and family. We lose out on human connection while we are struggling to make ends meet. While this may seem trivial, lack of community is one of the number one reasons for declining mental health, increases the effects of diagnoses like PTSD, depression and anxiety, and affects people's ability to implement resilience in the face of challenges and discrimination. While living within this system, how do we cope with the bustling life around us? A solution: Fika. Fika is the Swedish word meaning “to have coffee” and also refers to a time to sit with friends and family and take a break. To create this meaningful space in our day, I propose an assistant in your pocket to manage your time, track your stress levels, and connect you with mental health tools to keep persevering. While the to-do list seems infinite, Fika will help you prioritize what’s most important while still meeting the deadlines that never stop coming. Fika is for everyone but especially for those who don’t have the ability to have a personal assistant. It is for the everyday mom, the working dad, and the busy student. It is a free AI planner that makes sure life doesn’t get too overwhelming. Give Fika all your tasks and their deadlines and it will help you carve out the time to make it happen while monitoring your mental health throughout. You can choose at what intervals during the week you want to assess your current state while also checking in after each task to see how it increased or decreased your mood. The more you use Fika, the better it can help you by scheduling similar tasks at similar points in the day and learning what skills that come with those tasks cause you more or less stress. Fika is there for you all day, every day so that you have more time for that cup of coffee with family and friends. 
+
+
+# Tech Stack
+Frontend: Swift (SwiftUI), URLSession for API calls
+Backend: Python (FastAPI), Psycopg2 for PostgreSQL
+Database: PostgreSQL (user data, tasks & mood tracking)
+
+# Upcoming Updates
+The next update will include adding a bare-bones front end for the user to interact with their own data. After that, an scheduling algorithm will be implemented so that the user's tasks can be organized
+ 
