@@ -9,5 +9,4 @@ Backend: Python (FastAPI), Psycopg2 for PostgreSQL
 Database: PostgreSQL (user data, tasks & mood tracking)
 
 # Upcoming Updates
-The next update will include adding a bare-bones front end for the user to interact with their own data. After that, an scheduling algorithm will be implemented so that the user's tasks can be organized
- 
+The next update will include a full connection between the front end and the database and then implementing a scheduling algorithm to organize the users saved tasks.
