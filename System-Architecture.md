@@ -16,12 +16,4 @@ Fika is structured as a client-server application with a modular AI backend.
 - **AI Module:**  
   Uses reinforcement learning and historical trends to adapt user schedules.
 
-## 🔄 Flow Diagram
 
-```mermaid
-graph LR
-A[User Input] --> B[iOS App (SwiftUI)]
-B --> C[FastAPI Backend]
-C --> D[PostgreSQL DB]
-C --> E[AI/ML Models]
-E --> C
